@@ -25,8 +25,8 @@ The service operates as a sequential, microservice-inspired pipeline orchestrate
 Clone the repository and install dependencies:
 
 ```bash
-git clone [YOUR_GITHUB_REPO]
-cd medical-report-simplifier
+git clone https://github.com/River-unknown/PS7-MedicalReportSimplifier
+cd PS7-MedicalReportSimplifier
 pip install -r requirements.txt
 ```
 
